@@ -14,7 +14,7 @@ class PostScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.blue,
-        title: const Text('Post Screen', style: TextStyle(color: Colors.white)),
+        title: const Text('Post Screen with Cubit', style: TextStyle(color: Colors.white)),
         centerTitle: true,
       ),
       body: BlocBuilder<PostCubit, PostState>(

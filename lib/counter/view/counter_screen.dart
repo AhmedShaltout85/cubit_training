@@ -12,7 +12,7 @@ class CounterScreen extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: Colors.blue,
         title: const Text(
-          'Counter Screen',
+          'Counter Screen with Cubit',
           style: TextStyle(color: Colors.white),
         ),
         centerTitle: true,
